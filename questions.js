@@ -58,35 +58,6 @@ window.QUESTIONS = [
 "imgs": []
 },
 {
-"id": "q4",
-"num": 4,
-"chapter": 0,
-"q": "Chức năng giáo dục của Khoa học Lịch sử Đảng Cộng sản Việt Nam là gì?",
-"opts": [
-{
-"k": "A",
-"t": "Giáo dục lòng yêu nước, yêu nhân dân và con người"
-},
-{
-"k": "B",
-"t": "Giáo dục lý tưởng cách mạng, với mục tiêu độc lập dân tộc gắn liền chủ nghĩa xã hội"
-},
-{
-"k": "C",
-"t": "Giáo dục lý tưởng người cách mạng"
-},
-{
-"k": "D",
-"t": "Giáo dục thanh niên học sinh, những người yêu nước"
-}
-],
-"ans": [
-"B"
-],
-"note": "",
-"imgs": []
-},
-{
 "id": "q5",
 "num": 5,
 "chapter": 2,
@@ -111,93 +82,6 @@ window.QUESTIONS = [
 ],
 "ans": [
 "D"
-],
-"note": "",
-"imgs": []
-},
-{
-"id": "q6",
-"num": 6,
-"chapter": 0,
-"q": "Môn học của Lịch sử Đảng Cộng sản Việt Nam có những chức năng nào?",
-"opts": [
-{
-"k": "A",
-"t": "Chức năng nhận thức và phê phán, dự báo"
-},
-{
-"k": "B",
-"t": "Chức năng giáo dục và dự báo"
-},
-{
-"k": "C",
-"t": "Chức năng nhận thức, giáo dục, dự báo và phê phán"
-},
-{
-"k": "D",
-"t": "Chức năng nhận thức và dự báo"
-}
-],
-"ans": [
-"C"
-],
-"note": "",
-"imgs": []
-},
-{
-"id": "q7",
-"num": 7,
-"chapter": 0,
-"q": "Từ năm 1930 đến nay, Đảng Cộng sản Việt Nam đã đề ra mấy Cương lĩnh chính trị?",
-"opts": [
-{
-"k": "A",
-"t": "3"
-},
-{
-"k": "B",
-"t": "4"
-},
-{
-"k": "C",
-"t": "5"
-},
-{
-"k": "D",
-"t": "6"
-}
-],
-"ans": [
-"C"
-],
-"note": "",
-"imgs": []
-},
-{
-"id": "q9",
-"num": 9,
-"chapter": 0,
-"q": "Đâu là một trong những phương pháp cụ thể khi nghiên cứu, học tập Lịch sử Đảng Cộng sản Việt Nam?",
-"opts": [
-{
-"k": "A",
-"t": "Khái quát hóa, trừu tượng hóa"
-},
-{
-"k": "B",
-"t": "Liên kết, phán đoán"
-},
-{
-"k": "C",
-"t": "Lịch sử, logic"
-},
-{
-"k": "D",
-"t": "Nghiên cứu tài liệu"
-}
-],
-"ans": [
-"C"
 ],
 "note": "",
 "imgs": []
@@ -348,62 +232,6 @@ window.QUESTIONS = [
 "imgs": []
 },
 {
-"id": "q17",
-"num": 17,
-"chapter": 0,
-"q": "Khoa học Lịch sử Đảng có những chức năng nào? Chọn 3 đáp án đúng.",
-"opts": [
-{
-"k": "A",
-"t": "Chức năng nhận thức"
-},
-{
-"k": "B",
-"t": "Chức năng giáo dục"
-},
-{
-"k": "C",
-"t": "Chức năng dự báo và phê phán"
-},
-{
-"k": "D",
-"t": "Chức năng điều chỉnh hành vi"
-}
-],
-"ans": [
-"A",
-"B",
-"C"
-],
-"note": "",
-"imgs": []
-},
-{
-"id": "q18",
-"num": 18,
-"chapter": 0,
-"q": "Chủ đề của Đại hội đại biểu toàn quốc lần thứ XIII của Đảng Cộng sản Việt Nam là? (Lựa chọn phương án đúng nhất).",
-"opts": [
-{
-"k": "A",
-"t": "Tăng cường chỉnh đốn Đảng và hệ thống chính trị trong sạch vững mạnh, khơi dậy khát vọng phát triển đất nước, phát huy ý chí, sức mạnh đại đoàn kết toàn dân tộc kết hợp sức mạnh thời đại, tiếp tục đẩy mạnh toàn diện, đồng bộ công cuộc đổi mới, xây dựng và bảo vệ vững chắc Tổ quốc Việt Nam xã hội chủ nghĩa, giữ vững môi trường hòa bình, ổn định, phấn đấu đến giữa thế kỷ XXI nước ta trở thành nước phát triển theo định hướng xã hội chủ nghĩa."
-},
-{
-"k": "B",
-"t": "Tăng cường xây dựng, chỉnh đốn Đảng và hệ thống chính trị trong sạch, vững mạnh; khơi dậy ý chí và quyết tâm phát triển đất nước, phát huy sức mạnh đại đoàn kết toàn dân tộc kết hợp với sức mạnh thời đại; ... phấn đấu để đến giữa thế kỷ 21, nước ta trở thành một nước phát triển, theo định hướng xã hội chủ nghĩa."
-},
-{
-"k": "C",
-"t": "Tiếp tục đẩy mạnh toàn diện, đồng bộ công cuộc đổi mới."
-}
-],
-"ans": [
-"B"
-],
-"note": "",
-"imgs": []
-},
-{
 "id": "q19",
 "num": 19,
 "chapter": 1,
@@ -511,35 +339,6 @@ window.QUESTIONS = [
 {
 "k": "D",
 "t": "Xây dựng chủ nghĩa xã hội trên cả nước"
-}
-],
-"ans": [
-"A"
-],
-"note": "",
-"imgs": []
-},
-{
-"id": "q27",
-"num": 27,
-"chapter": 0,
-"q": "Phấn đấu đến giữa thế kỷ XXI, nước ta trở thành nước phát triển theo định hướng xã hội chủ nghĩa. Được đề cập trong Đại hội lần thứ mấy của Đảng Cộng sản Việt Nam?",
-"opts": [
-{
-"k": "A",
-"t": "Đại hội Đảng lần thứ XIII"
-},
-{
-"k": "B",
-"t": "Đại hội Đảng lần thứ XII"
-},
-{
-"k": "C",
-"t": "Đại hội Đảng lần thứ XI"
-},
-{
-"k": "D",
-"t": "Đại hội Đảng lần thứ X"
 }
 ],
 "ans": [
@@ -1388,35 +1187,6 @@ window.QUESTIONS = [
 ],
 "ans": [
 "C"
-],
-"note": "",
-"imgs": []
-},
-{
-"id": "q72",
-"num": 72,
-"chapter": 0,
-"q": "Nguyên tắc tổ chức cơ bản của Đảng Cộng sản Việt Nam là:",
-"opts": [
-{
-"k": "A",
-"t": "Dân chủ"
-},
-{
-"k": "B",
-"t": "Tập trung"
-},
-{
-"k": "C",
-"t": "Dân chủ tập trung"
-},
-{
-"k": "D",
-"t": "Tập trung dân chủ"
-}
-],
-"ans": [
-"D"
 ],
 "note": "",
 "imgs": []
@@ -3364,37 +3134,6 @@ window.QUESTIONS = [
 ]
 },
 {
-"id": "q145",
-"num": 145,
-"chapter": 0,
-"q": "Nội dung <mark>&quot;tập trung ưu tiên hoàn thiện thể chế kinh tế thị trường định hướng xã hội chủ nghĩa&quot;</mark> được Đại hội Đảng lần thứ XIII xác định là:",
-"opts": [
-{
-"k": "A",
-"t": "Hoàn thiện hệ thống luật pháp, cơ chế, chính sách"
-},
-{
-"k": "B",
-"t": "Ưu tiên chính sách phát triển kinh tế tư nhân"
-},
-{
-"k": "C",
-"t": "Ưu tiên chính sách phát triển kinh tế nhà nước"
-},
-{
-"k": "D",
-"t": "Tạo lập môi trường đầu tư, kinh doanh thuận lợi, lành mạnh, công bằng cho mọi thành phần kinh tế"
-}
-],
-"ans": [
-"A"
-],
-"note": "",
-"imgs": [
-"img/ch2_image5.png"
-]
-},
-{
 "id": "q146",
 "num": 146,
 "chapter": 2,
@@ -4883,35 +4622,6 @@ window.QUESTIONS = [
 {
 "k": "D",
 "t": "Do yêu cầu giải quyết vấn đề dân tộc trong khuôn khổ từng nước Đông Dương"
-}
-],
-"ans": [
-"C"
-],
-"note": "",
-"imgs": []
-},
-{
-"id": "q199",
-"num": 199,
-"chapter": 0,
-"q": "Tổng kết thành tựu 35 năm lãnh đạo công cuộc Đổi mới, <mark>Đại hội </mark><mark>XIII</mark><mark> của Đảng (1/2021) khẳng định:</mark>",
-"opts": [
-{
-"k": "A",
-"t": "Đất nước ta chưa bao giờ giàu mạnh như ngày nay"
-},
-{
-"k": "B",
-"t": "Đất nước ta đã cơ bản hoàn thành sự nghiệp công nghiệp hóa, hiện đại hóa"
-},
-{
-"k": "C",
-"t": "Đất nước ta chưa bao giờ có được cơ đồ, tiềm lực, vị thế và uy tín quốc tế như ngày nay"
-},
-{
-"k": "D",
-"t": "Đất nước ta đã trở thành một nước công nghiệp hiện đại, theo định hướng xã hội chủ nghĩa"
 }
 ],
 "ans": [
@@ -7983,35 +7693,6 @@ window.QUESTIONS = [
 "imgs": []
 },
 {
-"id": "q311",
-"num": 311,
-"chapter": 0,
-"q": "Định hướng phát triển đất nước đến năm 2030 mà Đại hội XIII của Đảng xác định là:",
-"opts": [
-{
-"k": "A",
-"t": "Nước đang phát triển có công nghiệp theo hướng hiện đại vượt qua mức thu nhập trung bình thấp"
-},
-{
-"k": "B",
-"t": "Nước đang phát triển có công nghiệp hiện đại, thu nhập trung bình cao"
-},
-{
-"k": "C",
-"t": "Nước đang phát triển có công nghiệp theo hướng hiện đại"
-},
-{
-"k": "D",
-"t": "Nước phát triển có thu nhập cao"
-}
-],
-"ans": [
-"B"
-],
-"note": "",
-"imgs": []
-},
-{
 "id": "q313",
 "num": 313,
 "chapter": 2,
@@ -8389,64 +8070,6 @@ window.QUESTIONS = [
 "imgs": []
 },
 {
-"id": "q378",
-"num": 378,
-"chapter": 0,
-"q": "Đại hội đại biểu toàn quốc lần thứ XIII Đảng Cộng sản Việt Nam họp từ ngày nào?",
-"opts": [
-{
-"k": "A",
-"t": "Từ ngày 23/1 - 1/2/2021"
-},
-{
-"k": "B",
-"t": "Từ ngày 25/1 - 1/2/2021"
-},
-{
-"k": "C",
-"t": "Từ ngày 26/1 - 1/2/2021"
-},
-{
-"k": "D",
-"t": "Từ ngày 24/1 - 1/2/2021"
-}
-],
-"ans": [
-"B"
-],
-"note": "",
-"imgs": []
-},
-{
-"id": "q379",
-"num": 379,
-"chapter": 0,
-"q": "Về kết quả thực hiện Nghị quyết Đại hội XII, Đại hội XIII đánh giá lĩnh vực nào dưới đây chưa trở thành động lực then chốt thúc đẩy phát triển kinh tế - xã hội?",
-"opts": [
-{
-"k": "A",
-"t": "Giáo dục và đào tạo, khoa học và công nghệ"
-},
-{
-"k": "B",
-"t": "Khoa học và công nghệ"
-},
-{
-"k": "C",
-"t": "Văn hóa xã hội"
-},
-{
-"k": "D",
-"t": "Giáo dục và đào tạo"
-}
-],
-"ans": [
-"A"
-],
-"note": "",
-"imgs": []
-},
-{
 "id": "q384",
 "num": 384,
 "chapter": 2,
@@ -8467,151 +8090,6 @@ window.QUESTIONS = [
 {
 "k": "D",
 "t": "Giải giáp quân đội Nhật"
-}
-],
-"ans": [
-"A"
-],
-"note": "",
-"imgs": []
-},
-{
-"id": "q391",
-"num": 391,
-"chapter": 0,
-"q": "Đại hội XIII đã đề ra mấy đột phá chiến lược để phát triển đất nước?",
-"opts": [
-{
-"k": "A",
-"t": "3 đột phá"
-},
-{
-"k": "B",
-"t": "4 đột phá"
-},
-{
-"k": "C",
-"t": "5 đột phá"
-},
-{
-"k": "D",
-"t": "6 đột phá"
-}
-],
-"ans": [
-"A"
-],
-"note": "",
-"imgs": []
-},
-{
-"id": "q392",
-"num": 392,
-"chapter": 0,
-"q": "Một trong những đột phá chiến lược mà Đại hội XIII đề ra là:",
-"opts": [
-{
-"k": "A",
-"t": "Xây dựng hệ thống kết cấu hạ tầng đồng bộ, hiện đại cả về kinh tế - xã hội"
-},
-{
-"k": "B",
-"t": "Đổi mới chính trị, đồng thời, từng bước đổi mới hệ thống chính trị"
-},
-{
-"k": "C",
-"t": "Đổi mới tư duy an ninh quốc phòng, đồng thời, từng bước đổi mới hệ thống chính trị"
-},
-{
-"k": "D",
-"t": "Đổi mới an sinh xã hội, đồng thời, từng bước đổi mới hệ thống chính trị"
-}
-],
-"ans": [
-"A"
-],
-"note": "",
-"imgs": []
-},
-{
-"id": "q393",
-"num": 393,
-"chapter": 0,
-"q": "Mọi công việc của Đảng, Nhà nước phải quán triệt sâu sắc lấy dân làm gốc, dân làm trung tâm, kiên trì thực hiện phương châm:",
-"opts": [
-{
-"k": "A",
-"t": "Dân biết, dân bàn, dân làm, dân kiểm tra, dân giám sát, dân thụ hưởng"
-},
-{
-"k": "B",
-"t": "Dân biết, dân bàn, dân làm, dân kiểm tra, dân giám sát"
-},
-{
-"k": "C",
-"t": "Dân biết, dân bàn, dân làm, dân kiểm tra"
-},
-{
-"k": "D",
-"t": "Của dân, do dân và vì dân"
-}
-],
-"ans": [
-"A"
-],
-"note": "",
-"imgs": []
-},
-{
-"id": "q411",
-"num": 411,
-"chapter": 0,
-"q": "Điền vào chỗ trống. Mục tiêu cụ thể được nêu trong Đại hội lần thứ XIII của Đảng đó là: &quot;Đến năm 2025, kỷ niệm 50 năm giải phóng hoàn toàn miền Nam, thống nhất đất nước: là nước đang phát triển, có công nghiệp theo hướng hiện đại, vượt qua mức thu nhập...&quot;",
-"opts": [
-{
-"k": "A",
-"t": "Trung bình thấp"
-},
-{
-"k": "B",
-"t": "Trung bình cao"
-},
-{
-"k": "C",
-"t": "Trung bình"
-},
-{
-"k": "D",
-"t": "Trung bình kém phát triển"
-}
-],
-"ans": [
-"A"
-],
-"note": "",
-"imgs": []
-},
-{
-"id": "q415",
-"num": 415,
-"chapter": 0,
-"q": "Một trong những nhiệm vụ trọng tâm trong nhiệm kỳ đại hội đã được Đại hội Đảng lần thứ XIII nêu ra là:",
-"opts": [
-{
-"k": "A",
-"t": "Tiếp tục đẩy mạnh xây dựng, chỉnh đốn Đảng, xây dựng Nhà nước pháp quyền xã hội chủ nghĩa và hệ thống chính trị toàn diện, trong sạch, vững mạnh. Đổi mới phương thức lãnh đạo, cầm quyền của Đảng"
-},
-{
-"k": "B",
-"t": "Ưu tiên phát triển công nghiệp công nghệ trung bình, công nghiệp chế tác, công nghiệp phần mềm và công nghiệp bổ trợ có lợi thế cạnh tranh"
-},
-{
-"k": "C",
-"t": "Tập trung phát triển công nghiệp nặng, công nghiệp chế tác, công nghiệp phần mềm và công nghiệp bổ trợ có lợi thế cạnh tranh"
-},
-{
-"k": "D",
-"t": "Khuyến khích phát triển tiểu thủ công nghiệp, công nghiệp chế tác, công nghiệp phần mềm và công nghiệp bổ trợ có lợi thế cạnh tranh"
 }
 ],
 "ans": [

@@ -2,7 +2,7 @@
 'use strict';
 const KEY = 'vnr202-full-srs-v1';
 const OLD_KEY = 'vnr202-srs-v1'; // trang cũ (200 câu): chuyển tiến trình sang nếu có
-const CH_NAME = { 0: 'Nhập môn / khác', 1: 'Chương 1', 2: 'Chương 2' };
+const CH_NAME = { 1: 'Chương 1', 2: 'Chương 2' };
 const CH_SHORT = { 0: 'NM', 1: 'C1', 2: 'C2', 3: 'C3' };
 const Q = window.QUESTIONS;
 const byId = Object.fromEntries(Q.map(q => [q.id, q]));
@@ -18,9 +18,9 @@ const fmtIvl = d => d < 1 ? 'hôm nay' : d === 1 ? '1 ngày' : d < 30 ? d + ' ng
 function normalize(s) {
   s = s && typeof s === 'object' ? s : {};
   s.cards = s.cards || {};
-  s.settings = Object.assign({ newPerDay: 300, chapters: [0, 1, 2], shuffle: false, roundSize: 7 }, s.settings);
+  s.settings = Object.assign({ newPerDay: 282, chapters: [1, 2], shuffle: false, roundSize: 7 }, s.settings);
   // v2: học rush toàn bộ câu mới trong một ngày (trước đây mặc định 20/ngày)
-  if (!s.settings.v) { s.settings.newPerDay = 300; s.settings.v = 2; }
+  if (!s.settings.v) { s.settings.newPerDay = 282; s.settings.v = 2; }
   s.log = s.log || {};
   s.daily = s.daily || {};
   // Bỏ các câu không còn trong bộ đề (ví dụ Chương 3 đã bị loại)
@@ -356,19 +356,19 @@ $('#f-q').addEventListener('input', renderRows);
 /* ---------- Cài đặt ---------- */
 function renderSettings() {
   $('#s-new').value = S.settings.newPerDay;
-  [0, 1, 2].forEach(n => $('#s-c' + n).checked = S.settings.chapters.includes(n));
+  [1, 2].forEach(n => $('#s-c' + n).checked = S.settings.chapters.includes(n));
   $('#s-shuffle').checked = S.settings.shuffle;
   $('#s-round').value = S.settings.roundSize;
 }
 function updateSettings() {
-  S.settings.newPerDay = Math.max(0, Math.min(300, parseInt($('#s-new').value, 10) || 0));
-  S.settings.chapters = [0, 1, 2].filter(n => $('#s-c' + n).checked);
+  S.settings.newPerDay = Math.max(0, Math.min(282, parseInt($('#s-new').value, 10) || 0));
+  S.settings.chapters = [1, 2].filter(n => $('#s-c' + n).checked);
   S.settings.shuffle = $('#s-shuffle').checked;
   S.settings.roundSize = Math.max(3, Math.min(30, parseInt($('#s-round').value, 10) || 7));
   const d = daily(); if (d.round && d.round.i === 0) d.round = null; // vòng chưa bắt đầu thì tạo lại theo cài đặt mới
   save(); cur = null;
 }
-['#s-new', '#s-round', '#s-c0', '#s-c1', '#s-c2', '#s-shuffle'].forEach(s => $(s).addEventListener('change', updateSettings));
+['#s-new', '#s-round', '#s-c1', '#s-c2', '#s-shuffle'].forEach(s => $(s).addEventListener('change', updateSettings));
 $('#b-export').onclick = () => {
   const a = document.createElement('a');
   a.href = URL.createObjectURL(new Blob([JSON.stringify(S, null, 1)], { type: 'application/json' }));
